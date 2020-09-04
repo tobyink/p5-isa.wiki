@@ -1,3 +1,11 @@
+For documentation, see the MetaCPAN page:
+
+* https://metacpan.org/pod/release/TOBYINK/isa-2.000/lib/isa.pm
+
+To report bugs, see:
+
+https://rt.cpan.org/Dist/Display.html?Queue=isa
+
 If you like isa.pm and want to donate, go to:
 
 * https://palpal.me/tobyink
