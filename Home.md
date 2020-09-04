@@ -4,7 +4,7 @@ For documentation, see the MetaCPAN page:
 
 To report bugs, see:
 
-https://rt.cpan.org/Dist/Display.html?Queue=isa
+* https://rt.cpan.org/Dist/Display.html?Queue=isa
 
 If you like isa.pm and want to donate, go to:
 
