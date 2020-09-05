@@ -20,7 +20,7 @@ Converts class names to function names.
 ```perl
 use feature 'say';
 require isa;
-say 'isa'->subname_for('Foo::Bar');    # ==> "isa_Foo_Bar"
+say 'isa'->subname_for( 'Foo::Bar' );    # ==> "isa_Foo_Bar"
 ```
 
 ## generate_coderef
@@ -29,7 +29,7 @@ Given a classname, generates a coderef that will check its argument is a blessed
 
 ```perl
 require isa;
-my $coderef = 'isa'->generate_coderef('Foo::Bar');
+my $coderef = 'isa'->generate_coderef( 'Foo::Bar' );
 $coderef->( bless {}, 'Foo::Bar' );    # ==> true
 $coderef->( bless {}, 'Foo::Baz' );    # ==> false
 ```
