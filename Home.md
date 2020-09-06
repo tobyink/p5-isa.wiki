@@ -12,7 +12,7 @@ To report bugs, see:
 
 Travis:
 
-* https://travis-ci.com/github/tobyink/p5-isa
+* https://travis-ci.org/github/tobyink/p5-isa
 
 If you like isa.pm and want to donate, go to:
 
