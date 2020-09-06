@@ -1,6 +1,6 @@
 For documentation, see the MetaCPAN page:
 
-* https://metacpan.org/pod/release/TOBYINK/isa-2.000/lib/isa.pm
+* https://metacpan.org/release/isa
 
 For the isa.pm developer API, see:
 
